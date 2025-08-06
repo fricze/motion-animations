@@ -1,0 +1,35 @@
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+:root {
+    /* adjust size to your liking */
+    --toggle-width: 200px;
+    --toggle-height: calc(var(--toggle-width) * 0.5);
+    --handle-size: calc(var(--toggle-width) * 0.3);
+}
+
+.toggle-container {
+    border: 1px solid blueviolet;
+    border-radius: 5px;
+    width: var(--toggle-width);
+    height: var(--toggle-height);
+    background: #8a2be229;
+    border-radius: 50px;
+    display: flex;
+    padding: 20px;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.toggle-handle {
+    width: var(--handle-size);
+    height: var(--handle-size);
+    background-color: #9911ff;
+    border-radius: 50%;
+}
